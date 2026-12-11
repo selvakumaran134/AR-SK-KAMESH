@@ -1,0 +1,19 @@
+{
+  "name": "kamesh-finance-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KAMESH FINANCE Android app using Capacitor and Supabase",
+  "scripts": {
+    "android:init": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android",
+    "android:build": "cap sync android && cd android && gradlew.bat assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
