@@ -473,6 +473,25 @@ let reorderMode = false;
 let pendingAadhaar = { front: null, back: null };
 let currentDayIndex = null;
 const STORAGE_KEY = 'kamesh_finance_borrowers_v1';
+
+console.log("JavaScript Started");
+console.log("Supabase Library:", window.supabase);
+console.log("Supabase Client:", sb);
+
+sb.from('borrowers')
+  .select('id')
+  .limit(1)
+  .then(({ data, error }) => {
+    if (error) {
+      console.error("SUPABASE ERROR:", error.message);
+    } else {
+      console.log("SUPABASE SUCCESS:", data);
+    }
+  })
+  .catch(err => {
+    console.error("TEST FAILED:", err);
+  });
+
 sb.from('borrowers')
   .select('id')
   .limit(1)
